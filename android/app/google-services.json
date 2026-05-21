@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "900530248552",
+    "project_id": "healthymealplanner-147b2",
+    "storage_bucket": "healthymealplanner-147b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:900530248552:android:d929c70ac32205ff9a14dd",
+        "android_client_info": {
+          "package_name": "com.example.quickbites"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJHpzW8yeamVUlFwfrPEWNoVMUEZmcapY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
